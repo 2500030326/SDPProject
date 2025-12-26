@@ -1,0 +1,146 @@
+/* ---------- Global Styles ---------- */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #fff8f4;
+  color: #333;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ---------- Header (Bright Gradient) ---------- */
+header {
+  background: linear-gradient(135deg, #ff007f, #ff6a00, #ffdf00);
+  padding: 25px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 4px 20px rgba(255, 0, 120, 0.4);
+  background-size: 250% 250%;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* ---------- Navigation Buttons ---------- */
+nav button,
+nav a button {
+  background: #ffffff;
+  color: #d4006e;
+  padding: 13px 24px;
+  border: none;
+  border-radius: 40px;
+  margin: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 3px 12px rgba(255,0,140,0.4);
+  transition: 0.25s ease-in-out;
+}
+
+nav button:hover {
+  background: #ffe3f2;
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(255,0,150,0.6);
+}
+
+/* ---------- Sections ---------- */
+section {
+  display: none;
+  padding: 40px;
+  text-align: center;
+}
+
+.visible {
+  display: block;
+}
+
+/* ---------- Home Section (No Animations) ---------- */
+#home {
+  position: relative;
+  min-height: 90vh;
+  padding: 90px 30px;
+  color: white;
+  background: 
+    linear-gradient(rgba(255, 50, 100, 0.5), rgba(255, 180, 0, 0.5)),
+    url("../images/food-bg.jpg") center/cover no-repeat;
+}
+
+#home h2 {
+  font-size: 46px;
+  font-weight: 800;
+  text-shadow: 0 3px 10px rgba(0,0,0,0.4);
+}
+
+#home p {
+  max-width: 850px;
+  margin: 20px auto;
+  font-size: 20px;
+  line-height: 1.6;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.35);
+}
+
+/* Home images */
+#home img {
+  width: 300px;
+  border-radius: 20px;
+  margin: 20px;
+  box-shadow: 0 10px 30px rgba(255,0,100,0.4);
+  transition: 0.25s;
+}
+
+#home img:hover {
+  transform: scale(1.07);
+  box-shadow: 0 14px 40px rgba(255,180,0,0.8);
+}
+
+/* ---------- Form Styles ---------- */
+form input,
+form button {
+  width: 95%;
+  max-width: 450px;
+  padding: 14px;
+  margin: 14px auto;
+  border-radius: 12px;
+  border: 2px solid #ff4db2;
+  font-size: 16px;
+  display: block;
+}
+
+form input:focus {
+  border-color: #ff8a00;
+  box-shadow: 0 0 10px rgba(255,140,0,0.5);
+  outline: none;
+}
+
+form button {
+  background: linear-gradient(135deg, #ff007a, #ff6a00);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  transition: 0.25s;
+  box-shadow: 0 4px 16px rgba(255,0,130,0.4);
+}
+
+form button:hover {
+  background: linear-gradient(135deg, #ffda00, #ff007a);
+  box-shadow: 0 8px 22px rgba(255,180,0,0.6);
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background: linear-gradient(135deg, #ff007f, #ff6a00);
+  color: white;
+  padding: 18px;
+  text-align: center;
+  font-size: 16px;
+  box-shadow: 0 -4px 14px rgba(255,0,130,0.4);
+  margin-top: 40px;
+}

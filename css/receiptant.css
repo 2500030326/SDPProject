@@ -1,0 +1,142 @@
+body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #f0f8ff;
+      color: #333;
+      background:url('../images/wall.jpg');
+    background-size: cover;
+    }
+
+.header {
+      background: linear-gradient(135deg, #0288d1, #4fc3f7);
+      color: white;
+      text-align: center;
+      padding: 30px 10px;
+    }
+
+.header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+.header p {
+      margin-top: 5px;
+      font-size: 16px;
+    }
+
+.section {
+      width: 90%;
+      max-width: 1000px;
+      margin: 30px auto;
+    }
+
+    h2 {
+      text-align: center;
+      color: #0277bd;
+      margin-bottom: 20px;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 15px;
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      border-radius: 10px;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      color: #01579b;
+      margin-bottom: 5px;
+    }
+
+    .card p {
+      margin: 5px 0;
+      font-size: 14px;
+    }
+
+    .impact {
+      background-color: #e1f5fe;
+      border-left: 5px solid #0288d1;
+      padding: 15px;
+      border-radius: 8px;
+      margin: 40px 0;
+    }
+
+    .footer {
+      background-color: #0277bd;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 40px;
+    }
+    nav button {
+  margin: 0.3rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  background: white;
+  color: #4caf50;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+nav ul:hover {
+  background: #e8f5e9;
+}
+iframe{
+    width: 800px;
+    height: 450px;
+    border: 0;
+    margin-left: 500px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(198, 177, 177, 0);
+    text-align: center;
+
+}
+.search-box{
+    padding: 20px;
+    border-radius: 8px;
+    border:1px solid#bbbb;
+    outline: none;
+    transition: 0.2s;
+}
+
+button{
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: none;
+    background-color: #0078ff;
+    color: white;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #005fcc;
+}
+input{
+    padding: 10px;
+    margin: 8px;
+    border: none;
+    border-radius: 6px;
+    width:40%;
+    transition: box-shadow 0.3s ease;
+    margin-left: 500px;
+}

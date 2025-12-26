@@ -1,0 +1,136 @@
+.body{
+    text-align: center;
+    background-color:rgb(156, 239, 156);
+}
+h1{
+    background-color:#4caf50;
+}
+.nav-links {
+    list-style: none;
+  display:flex;
+  gap: 2.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+  color: rgb(12, 12, 12);
+}
+
+.nav-links a:hover {
+  color:#c3c9ca;
+}
+img{
+  width: 50%;
+  height: 10%;
+}
+
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  
+  background: linear-gradient( 80deg,rgb(177, 235, 177),white,rgb(202, 244, 202));
+
+  color: #333;
+}
+
+header {
+  background: #4caf50;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav button {
+  margin: 0.3rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  background: white;
+  color: #4caf50;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+nav button:hover {
+  background: #e8f5e9;
+}
+
+main {
+  padding: 2rem;
+  text-align: center;
+}
+
+section {
+  display: none;
+}
+
+.visible {
+  display: block;
+}
+
+form input,
+form button {
+  margin: 0.5rem;
+  padding: 0.6rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background: #4caf50;
+  color: white;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #45a049;
+}
+
+#donorList,
+#availableFood,
+#adminPanel {
+  margin-top: 1rem;
+  text-align: left;
+}
+
+footer {
+  text-align: center;
+  background: #4caf50;
+  color: white;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+.roles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  color: #4caf50;
+  margin-bottom: 0.5rem;
+}
+
+.about-img {
+  width: 90%;
+  max-width: 600px;
+  border-radius: 15px;
+  margin-top: 1.5rem;
+}

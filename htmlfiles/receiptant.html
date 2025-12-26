@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipient Page</title>
+    <link rel="stylesheet" type="text/css" href="../css/receiptant.css">
+</head>
+<body>
+  <header>
+        <nav>
+      <a href="homepage.html"><button>Home</button></a>
+      <a href="about.html"><button>About</button></a>
+      <a href="donor.html"><button>Donor</button></a>
+      <a href="receiptant.html"><button>Receiptant</button></a>
+      <a href="contact.html"><button>Contact</button></a>
+      <a href="awareness.html"><button>Awareness</button></a>
+    </nav>
+  </header>
+        <div class="header">
+  <h1> Food Connect - Recipient Portal</h1>
+  <p>Browse available food donations and collect what your organization needs.</p>
+        </div>
+        <div class="section">
+
+           <div class="impact">
+    <h2> Did You Know?</h2>
+    <p>Each day, tons of food go to waste while many go hungry.  
+    FoodSave helps bridge that gap by connecting donors and recipient organizations.</p>
+  </div>
+
+  <h2>Available Donations</h2>
+
+  <div class="card-grid">
+    <div class="card">
+      <img src="../images/cookedmeals.jpg" alt="Cooked Meals">
+      <h3>Cooked Meals</h3>
+      <p>20 Meals Available</p>
+      <p>📍 City Center</p>
+      <p> Freshly prepared and ready for pickup today</p>
+    </div>
+
+    <div class="card">
+      <img src="../images/freshveget.jpg" alt="Fresh Vegetables">
+      <h3>Fresh Vegetables</h3>
+      <p>15 kg Available</p>
+      <p>📍 Downtown Market</p>
+      <p> Local farmers donating fresh produce</p>
+    </div>
+
+    <div class="card">
+      <img src="../images/bakery.jpg" alt="Bakery Items">
+      <h3>Bakery Items</h3>
+      <p>10 Packs Available</p>
+      <p>📍 Green Bakery</p>
+      <p> Fresh bread and pastries made this morning</p>
+    </div>
+
+    <div class="card">
+      <img src="../images/fruits.jpg" alt="Fruits">
+      <h3>Fruits Basket</h3>
+      <p>25 kg Available</p>
+      <p>📍 Fresh Mart</p>
+      <p> Apples, bananas, and oranges — ready to deliver</p>
+    </div>
+    
+    <div class="card">
+      <img src="../images/dairy.jpg" alt="Dairy Products">
+      <h3>Dairy Products</h3>
+      <p>10 Litres of Milk & 5 Cheese Packs</p>
+      <p>📍 MilkyWay Suppliers</p>
+      <p> Fresh dairy items donated today morning</p>
+    </div>
+
+        <div class="card">
+      <img src="../images/canned.jpg" alt="Canned Goods">
+      <h3>Canned Goods</h3>
+      <p>30 Cans Available</p>
+      <p>📍 Helping Hands Store</p>
+      <p> Long shelf-life food for families in need</p>
+    </div>
+
+
+  </div>
+</div>
+<br><br>
+
+ 
+           <div class="search-box">
+        <input type="text"id="locationInput"placeholder=" our locations near by you">
+        <button onclick="searchLocation()">Search</button>
+    </div>
+    <iframe id="mapFrame"
+    src="https://www.google.com/maps?q=KL%20University&output=embed"></iframe>
+        <script src="../jsfiles/receiptant.js"></script>
+        </div>
+        <div class="footer">
+            <p>Food Connect | Together Against Food Waste</p>
+        </div>
+</body>
+</html>
